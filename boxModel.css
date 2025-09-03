@@ -1,0 +1,37 @@
+* {
+    box-sizing: border-box; /*both boxes will have same width and height, takes priority*/
+    margin: 0;
+    padding: 0;
+}
+
+.box1 {
+    border: 2px solid black;
+ /* padding-left: 5px;
+    padding-top: 6px;
+    padding-right: 4px;
+    padding-bottom: 8px; */
+    
+    padding: 40px 50px;
+ /* padding: all-sides; (one parameter)
+    padding: top right bottom left; (four parameters)
+    padding: top-bottom left-right; (two paramenters)*/
+
+    margin: 5px;
+/*  margin: all-sides; (one parameter)
+    margin: top right bottom left; (four parameters)
+    margin: top-bottom left-right; (two parameters)*/
+
+    margin-bottom: 100px; /* will override lower px margin */
+    width: 300px;
+    height: 200px;
+}
+
+/* height + border + padding = actual height 
+   width + border + padding = actual width*/
+
+.box2 {
+    border: 2px solid black;
+    margin-top: 80px;
+    height: 200px;
+    width: 300px;
+}

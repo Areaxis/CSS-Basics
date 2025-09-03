@@ -1,0 +1,74 @@
+.box1 {
+    background-color: lightblue;
+    width: 200px;
+    height: 100px;
+    margin: 10px;
+    display: block;
+}
+
+.box2 {
+    background-color: lightcoral;
+    width: 200px;
+    height: 100px;
+    margin: 10px;
+    display: none; /* this will not display the box but its still there in inspect*/
+}
+
+.box3 {
+    background-color: lightgreen;
+    width: 200px;
+    height: 100px;
+    margin: 10px;
+    display: block;
+}
+/* inline element we cannot add custom width or height */
+
+.span1 {
+    background-color: blueviolet;
+    width: 200px; /* no effect unless display to block*/
+    height: 100px; /* no effect unless display to block*/
+    margin: 50px; /* no horizontal margin */
+    display: inline; /* changed to block level element, default inline*/
+}
+
+.span2 {
+    background-color: brown;
+    width: 200px; 
+    height: 100px;
+    margin: 50px;
+    display: inline;
+}
+
+.span3 {
+    background-color: darkorange;
+    width: 200px;
+    height: 100px;
+    margin: 50px;
+    display: inline;
+
+}
+
+.box4 {
+    background-color: lightsteelblue;
+    width: 200px;
+    height: 100px;
+    margin: 10px;
+    display: inline-block;
+}
+
+.box5 {
+    background-color: lightpink;
+    width: 200px;
+    height: 100px;
+    margin: 10px;
+    display: inline-block;
+    visibility: hidden; /* this will not display the box but its still taking space */
+}
+
+.box6 {
+    background-color: lightyellow;
+    width: 200px;
+    height: 100px;
+    margin: 10px;
+    display: inline-block;
+}

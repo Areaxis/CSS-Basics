@@ -1,0 +1,70 @@
+.container {
+    width: 1400px;
+    height: 700px;
+    background-color: aqua;
+    border: 2px solid black;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    background-color: brown;
+    margin: 10px;
+    position: relative; /* to use top and left */
+    border-radius: 100px;
+    top: 0px;
+    left: 0px;
+    /* animation-name: bottomMovement;
+    animation-duration: 5s;
+    animation-timing-function: ease;
+    animation-delay: 2s;
+    animation-iteration-count: 2;
+    animation-direction: alternate;
+    animation-fill-mode: backwards; */
+    animation: bottomMovement 5s linear 2s 2 
+    alternate backwards, /*(for stacking animation) bottomStuff 3s ease-in 0s 2 alternate forwards; */
+    /* animation: name duration timing-function delay 
+    iteration-count direction fill-mode; */
+}
+
+@keyframes bottomMovement {
+    0% {
+        top: 0px;
+        left: 0px;
+    }
+
+    25% {
+        top: 0px;
+        left: 1100px;
+        background-color: beige;
+        color: blue
+    }
+
+    50% {
+        top: 400px;
+        left: 1100px;
+        background-color: lightgreen;
+        color: purple;
+    }
+
+    100% {
+        top: 400px;
+        left: 0px;
+        background-color: blue;
+        color: red
+    }
+    
+    /* 0% and 100% is same as from and to 
+    from {
+        top: 0px;
+        left:0px;
+    }
+
+    to {
+        top: 0px;
+        left: 1150px;
+    } */
+}

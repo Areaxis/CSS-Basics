@@ -1,0 +1,44 @@
+/* static, relative, absolute, fixed, sticky */
+
+.container {
+    width: 100vw; /*viewport width*/
+    height: 2000px;
+    background-color: brown;
+    border: 1px solid black;
+    /*position: relative; /* this is the reference point for absolute positioning */
+}
+
+.container1 {
+    width: 100vw; /*viewport width*/
+    height: 2000px;
+    background-color: green;
+    border: 1px solid black;
+    /*position: relative; /* this is the reference point for absolute positioning */
+}
+.box {
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+    border: 1px solid black;
+}
+
+/* every element is static by default, cannot move element when it is.
+   use position to turn it to relative to move, or use absolute to allow
+   other elements to take its space*/
+
+.box1 {
+    position: relative;
+    left: 300px;
+    top: 0px; /* moves relative to the body element (when absolute and container not relative) */
+}
+
+.box2 {
+    position: sticky;
+    top: 0px;
+}
+
+.box3 {
+    position: fixed;
+    top: 400px;
+}
+

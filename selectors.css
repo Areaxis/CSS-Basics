@@ -1,0 +1,31 @@
+/* universal selector, least priority*/
+
+* {
+    color: yellowgreen;
+}
+/* element selector, less than class */
+h1 {
+    color: blue;
+}
+
+p {
+    color: green;
+}
+
+/* id selector, highest priority */
+#heading1 {
+    color: brown;
+}
+
+#heading2 {
+    color: red;
+}
+
+#heading3 {
+    color: orange;
+}
+
+/* class selector, less priority than id */
+.para {
+    color: blueviolet;
+}

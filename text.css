@@ -1,0 +1,21 @@
+p {
+    text-align: justify;
+    font-weight: lighter;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+
+h1 {
+    text-align: center;
+    text-decoration: red underline dashed 2px;
+
+/*  text-decoration-color: ;
+    text-decoration-line: ;
+    text-decoration-style:;
+    text-decoration-thickness: ;
+*/
+    }
+
+#one {
+    font-family: Cambria;
+}
